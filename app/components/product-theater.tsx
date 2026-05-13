@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const metrics = [
   ["Participants", "2,418"],
   ["Proofs submitted", "846"],
@@ -15,6 +17,14 @@ const activity = [
 export function ProductTheater() {
   return (
     <div className="product-theater" aria-label="WRLD Engine product previews">
+      <Image
+        className="theater-icon"
+        src="/wrld-engine-logo-lockup.png"
+        alt=""
+        width={118}
+        height={118}
+        aria-hidden="true"
+      />
       <div className="mockup dashboard">
         <div className="mockup-top">
           <span>WRLD Dashboard</span>

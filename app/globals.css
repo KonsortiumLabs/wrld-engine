@@ -121,6 +121,20 @@ textarea {
   font-weight: 850;
 }
 
+.brand-logo {
+  width: 164px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 18px rgba(255, 255, 255, 0.08));
+}
+
+.footer-logo {
+  width: 184px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 18px rgba(255, 255, 255, 0.08));
+}
+
 .brand-mark {
   position: relative;
   display: grid;
@@ -205,6 +219,19 @@ textarea {
   z-index: 2;
   width: min(var(--max), 100%);
   margin: 0 auto;
+}
+
+.hero-icon {
+  width: 132px;
+  height: 132px;
+  object-fit: cover;
+  object-position: 50% 26%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 24px;
+  margin-bottom: 20px;
+  opacity: 0.9;
+  mix-blend-mode: screen;
+  filter: drop-shadow(0 0 34px rgba(255, 255, 255, 0.12));
 }
 
 .badge,
@@ -564,6 +591,20 @@ h3 {
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.12),
     0 34px 120px rgba(0, 0, 0, 0.28);
+}
+
+.theater-icon {
+  position: absolute;
+  top: 24px;
+  right: 26px;
+  z-index: 1;
+  width: 118px;
+  height: 118px;
+  object-fit: cover;
+  object-position: 50% 24%;
+  opacity: 0.16;
+  mix-blend-mode: screen;
+  pointer-events: none;
 }
 
 .mockup,
@@ -1032,10 +1073,50 @@ h3 {
   grid-template-columns: repeat(3, 1fr);
 }
 
+.pricing-head {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 28px;
+  align-items: end;
+  margin-bottom: 34px;
+}
+
+.pricing-head .section-heading {
+  margin-bottom: 0;
+}
+
+.billing-toggle {
+  display: inline-grid;
+  grid-template-columns: 1fr 1.35fr;
+  min-width: 360px;
+  border: 1px solid rgba(217, 221, 225, 0.18);
+  border-radius: 14px;
+  padding: 5px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.025)),
+    rgba(255, 255, 255, 0.045);
+}
+
+.billing-toggle button {
+  min-height: 42px;
+  border: 0;
+  border-radius: 10px;
+  color: var(--muted);
+  background: transparent;
+  font-weight: 850;
+  cursor: pointer;
+}
+
+.billing-toggle button.active {
+  color: #050505;
+  background: linear-gradient(180deg, var(--text), var(--chrome));
+  box-shadow: 0 12px 34px rgba(255, 255, 255, 0.12);
+}
+
 .pricing-card {
   position: relative;
   display: flex;
-  min-height: 590px;
+  min-height: 650px;
   flex-direction: column;
   padding: 26px;
 }
@@ -1052,12 +1133,42 @@ h3 {
   margin: 12px 0 0;
 }
 
-.price {
+.price-stack {
+  display: grid;
+  gap: 12px;
   margin: 28px 0 24px;
+}
+
+.setup-price {
+  margin: 0;
   color: var(--text);
-  font-size: 1.55rem;
+  font-size: 1.85rem;
+  font-weight: 920;
+  line-height: 1.08;
+}
+
+.support-price {
+  display: grid;
+  gap: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 13px;
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.support-price strong {
+  color: var(--chrome);
+  font-size: 1.08rem;
+}
+
+.support-price span {
+  width: fit-content;
+  border-radius: 999px;
+  padding: 6px 8px;
+  color: #09110c;
+  background: var(--signal);
+  font-size: 0.78rem;
   font-weight: 900;
-  line-height: 1.12;
 }
 
 ul {
@@ -1090,6 +1201,55 @@ li::before {
 .support-note {
   max-width: 860px;
   margin: 24px 0 0;
+}
+
+.addons-panel {
+  display: grid;
+  grid-template-columns: 0.62fr 1fr;
+  gap: 28px;
+  margin-top: 38px;
+  border: 1px solid rgba(217, 221, 225, 0.16);
+  border-radius: 22px;
+  padding: 30px;
+  background:
+    linear-gradient(135deg, rgba(20, 84, 57, 0.22), rgba(255, 255, 255, 0.03)),
+    rgba(255, 255, 255, 0.035);
+}
+
+.addons-panel h3 {
+  font-size: 2rem;
+}
+
+.addons-panel p {
+  color: var(--muted);
+  line-height: 1.58;
+}
+
+.addons-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.addon-row {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.addon-row span {
+  color: var(--soft);
+}
+
+.addon-row strong {
+  color: var(--signal);
+  text-align: right;
 }
 
 .purchase-band {
@@ -1223,6 +1383,8 @@ details p {
 }
 
 .final-cta {
+  position: relative;
+  overflow: hidden;
   margin-bottom: 90px;
   border: 1px solid rgba(217, 221, 225, 0.22);
   border-radius: 18px;
@@ -1230,6 +1392,19 @@ details p {
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.035)),
     rgba(255, 255, 255, 0.04);
+}
+
+.cta-icon {
+  position: absolute;
+  right: 38px;
+  top: 34px;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  object-position: 50% 24%;
+  opacity: 0.16;
+  mix-blend-mode: screen;
+  pointer-events: none;
 }
 
 .final-cta p {
@@ -1283,9 +1458,21 @@ details p {
 
   .feature-grid,
   .pricing-grid,
+  .pricing-head,
+  .addons-panel,
   .stat-grid,
   .flagship-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pricing-head,
+  .addons-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .billing-toggle {
+    width: 100%;
+    min-width: 0;
   }
 
   .loop-strip {
@@ -1319,6 +1506,10 @@ details p {
     display: none;
   }
 
+  .brand-logo {
+    width: 118px;
+  }
+
   .site-header nav a {
     padding: 8px 7px;
     font-size: 0.78rem;
@@ -1327,6 +1518,12 @@ details p {
   .hero {
     min-height: 96svh;
     padding: 112px 12px 96px;
+  }
+
+  .hero-icon {
+    width: 92px;
+    height: 92px;
+    border-radius: 18px;
   }
 
   .hero-overlay {
@@ -1370,6 +1567,7 @@ details p {
 
   .feature-grid,
   .pricing-grid,
+  .addons-grid,
   .stat-grid,
   .flagship-grid,
   .field-row,
@@ -1409,6 +1607,11 @@ details p {
   .product-theater {
     min-height: auto;
     padding: 12px;
+  }
+
+  .theater-icon,
+  .cta-icon {
+    display: none;
   }
 
   .dashboard,

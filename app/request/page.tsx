@@ -19,7 +19,7 @@ type RequestPageProps = {
 function selectedPackage(packageKey?: string) {
   if (packageKey === "starter") return "Starter WRLD";
   if (packageKey === "activation") return "Activation WRLD";
-  if (packageKey === "full") return "Full WRLD";
+  if (packageKey === "custom" || packageKey === "full") return "Custom WRLD";
   return "Not sure yet";
 }
 

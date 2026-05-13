@@ -2,7 +2,7 @@
 
 import { FormEvent, useState } from "react";
 
-const packages = ["Starter WRLD", "Activation WRLD", "Full WRLD", "Not sure yet"];
+const packages = ["Starter WRLD", "Activation WRLD", "Custom WRLD", "Not sure yet"];
 const budgets = [
   "Under $2,500",
   "$2,500-$5,000",

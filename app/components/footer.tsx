@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { siteConfig } from "@/src/config/site";
 
 export function Footer() {
@@ -6,10 +7,13 @@ export function Footer() {
     <footer className="footer">
       <div>
         <Link className="brand" href="/" aria-label="WRLD Engine home">
-          <span className="brand-mark">
-            <span>W</span>
-          </span>
-          <span>{siteConfig.name}</span>
+          <Image
+            className="footer-logo"
+            src="/wrld-engine-logo-wordmark.png"
+            alt={siteConfig.name}
+            width={184}
+            height={52}
+          />
         </Link>
         <p>Build a WRLD people can enter.</p>
         <p>Flagship WRLD: SOIRÉ World</p>

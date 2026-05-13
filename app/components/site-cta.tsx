@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { siteConfig } from "@/src/config/site";
 
 type SiteCtaProps = {
@@ -11,6 +12,14 @@ export function SiteCta({
 }: SiteCtaProps) {
   return (
     <section className="final-cta">
+      <Image
+        className="cta-icon"
+        src="/wrld-engine-logo-lockup.png"
+        alt=""
+        width={96}
+        height={96}
+        aria-hidden="true"
+      />
       <p className="section-kicker">Build the next layer</p>
       <h2>{title}</h2>
       <p>{copy}</p>

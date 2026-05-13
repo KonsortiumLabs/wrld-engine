@@ -10,7 +10,7 @@ import { SiteCta } from "@/app/components/site-cta";
 export const metadata: Metadata = {
   title: "Pricing | WRLD Engine",
   description:
-    "Launch a premium white-label WRLD using the WRLD Engine framework. Starter, Activation, and Full WRLD builds available.",
+    "Launch a premium white-label WRLD using the WRLD Engine framework. Starter, Activation, and Custom WRLD builds available.",
 };
 
 export default function PricingPage() {
@@ -21,7 +21,7 @@ export default function PricingPage() {
         <PageHero
           eyebrow="Pricing / build"
           title="Launch your WRLD."
-          copy="Early WRLDs are built as premium white-label deployments using the WRLD Engine framework. Choose a starting point, then shape the system around your campaign, community, or brand."
+          copy="Start with the system you need now. Add modules as your audience, campaign, or community grows."
           primaryLabel="Request a Build"
           primaryHref="/request"
         />

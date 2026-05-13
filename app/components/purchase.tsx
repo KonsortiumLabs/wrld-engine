@@ -17,7 +17,7 @@ export function Purchase() {
         <a href={packageActionUrl("starter")}>Reserve Starter Build</a>
         <a href={packageActionUrl("activation")}>Reserve Activation Build</a>
         <a href={discoveryUrl}>Book Discovery Call</a>
-        <a href="/request">Request Invoice</a>
+        <a href={packageActionUrl("custom")}>Request Invoice</a>
       </div>
     </section>
   );

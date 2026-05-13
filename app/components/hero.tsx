@@ -14,6 +14,14 @@ export function Hero() {
       />
       <div className="hero-overlay" />
       <div className="hero-content">
+        <Image
+          className="hero-icon"
+          src="/wrld-engine-logo-lockup.png"
+          alt=""
+          width={132}
+          height={132}
+          aria-hidden="true"
+        />
         <p className="badge">Flagship WRLD: SOIRÉ World is live.</p>
         <h1 id="hero-title">Build a WRLD people can enter.</h1>
         <p className="hero-copy">

@@ -73,7 +73,7 @@ Open [src/config/site.ts](/src/config/site.ts) and update:
 payments: {
   starterDepositUrl: "",
   activationDepositUrl: "",
-  fullWrldInquiryUrl: "",
+  customWrldInquiryUrl: "",
   discoveryCallUrl: "",
 }
 ```

@@ -47,6 +47,10 @@ export const metadata: Metadata = {
       "Cultural infrastructure for interactive brand WRLDs.",
     images: ["/wrld-engine-hero.png"],
   },
+  icons: {
+    icon: "/wrld-engine-logo-lockup.png",
+    apple: "/wrld-engine-logo-lockup.png",
+  },
 };
 
 export default function RootLayout({

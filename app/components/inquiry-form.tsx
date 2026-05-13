@@ -71,6 +71,13 @@ export function InquiryForm({ initialPackage, submitted = false }: InquiryFormPr
         method="post"
         onSubmit={onSubmit}
       >
+        <input
+          className="hidden-field"
+          name="companyUrl"
+          tabIndex={-1}
+          autoComplete="off"
+          aria-hidden="true"
+        />
         <div className="field-row">
           <label>
             Name
